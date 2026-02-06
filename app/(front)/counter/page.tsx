@@ -5,11 +5,11 @@ import React from "react"
 export default function CounterPage() {
     const [count, setCount] = useState(0)
 
-    //Auto Counter up every 0.75 sec
+    //Auto Counter up every 1 sec
     useEffect (() => {
         const interval = setInterval(() => {
             setCount((prevCount) => prevCount + 1)
-        }, 750)
+        }, 1000)
         return () => clearInterval(interval)
     })
 
